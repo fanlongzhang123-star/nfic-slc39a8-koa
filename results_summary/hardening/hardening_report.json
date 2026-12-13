@@ -1,0 +1,294 @@
+{
+ "composition": [
+  {
+   "contrast": "High_Inflam_vs_Low_Inflam_KOA",
+   "gene": "NFIC",
+   "n": 22,
+   "d_cohen": -1.6051,
+   "beta_unadj": -2.233,
+   "p_unadj": 0.0013,
+   "beta_adj": -2.4888,
+   "p_adj": 0.1625,
+   "attenuation_pct": -11.4559
+  },
+  {
+   "contrast": "High_Inflam_vs_Low_Inflam_KOA",
+   "gene": "SLC39A8",
+   "n": 22,
+   "d_cohen": 1.4775,
+   "beta_unadj": 1.0164,
+   "p_unadj": 0.0025,
+   "beta_adj": -0.1137,
+   "p_adj": 0.8988,
+   "attenuation_pct": 111.1906
+  },
+  {
+   "contrast": "RA_vs_Normal",
+   "gene": "NFIC",
+   "n": 180,
+   "d_cohen": -2.9596,
+   "beta_unadj": -2.4761,
+   "p_unadj": 0.0,
+   "beta_adj": -1.9375,
+   "p_adj": 0.0,
+   "attenuation_pct": 21.7499
+  },
+  {
+   "contrast": "RA_vs_Normal",
+   "gene": "SLC39A8",
+   "n": 180,
+   "d_cohen": 2.3458,
+   "beta_unadj": 2.5274,
+   "p_unadj": 0.0,
+   "beta_adj": 1.6028,
+   "p_adj": 0.0,
+   "attenuation_pct": 36.5818
+  }
+ ],
+ "scrna": [
+  {
+   "cell_type": "FLS_Fibroblasts",
+   "gene": "NFIC",
+   "n_RA": 1903,
+   "n_KOA": 6032,
+   "mean_RA": 0.7636,
+   "mean_KOA": 1.1138,
+   "log2_diff": -0.544,
+   "auc_RA_vs_KOA": 0.34,
+   "p": 0.0
+  },
+  {
+   "cell_type": "T_cells",
+   "gene": "NFIC",
+   "n_RA": 583,
+   "n_KOA": 95,
+   "mean_RA": 0.0891,
+   "mean_KOA": 0.2328,
+   "log2_diff": -1.3749,
+   "auc_RA_vs_KOA": 0.4383,
+   "p": 0.0
+  },
+  {
+   "cell_type": "Endothelial",
+   "gene": "NFIC",
+   "n_RA": 844,
+   "n_KOA": 304,
+   "mean_RA": 0.6237,
+   "mean_KOA": 0.6415,
+   "log2_diff": -0.0407,
+   "auc_RA_vs_KOA": 0.4821,
+   "p": 0.3295
+  },
+  {
+   "cell_type": "Macrophages_Monocytes",
+   "gene": "NFIC",
+   "n_RA": 690,
+   "n_KOA": 1045,
+   "mean_RA": 0.3602,
+   "mean_KOA": 0.3867,
+   "log2_diff": -0.1021,
+   "auc_RA_vs_KOA": 0.4975,
+   "p": 0.838
+  },
+  {
+   "cell_type": "Macrophages_Monocytes",
+   "gene": "S100A9",
+   "n_RA": 690,
+   "n_KOA": 1045,
+   "mean_RA": 1.6508,
+   "mean_KOA": 0.4529,
+   "log2_diff": 1.8637,
+   "auc_RA_vs_KOA": 0.7906,
+   "p": 0.0
+  },
+  {
+   "cell_type": "FLS_Fibroblasts",
+   "gene": "S100A9",
+   "n_RA": 1903,
+   "n_KOA": 6032,
+   "mean_RA": 0.0504,
+   "mean_KOA": 0.0206,
+   "log2_diff": 1.2524,
+   "auc_RA_vs_KOA": 0.5088,
+   "p": 0.0001
+  },
+  {
+   "cell_type": "Endothelial",
+   "gene": "S100A9",
+   "n_RA": 844,
+   "n_KOA": 304,
+   "mean_RA": 0.0247,
+   "mean_KOA": 0.0053,
+   "log2_diff": 2.0367,
+   "auc_RA_vs_KOA": 0.5038,
+   "p": 0.4363
+  },
+  {
+   "cell_type": "T_cells",
+   "gene": "S100A9",
+   "n_RA": 583,
+   "n_KOA": 95,
+   "mean_RA": 0.0099,
+   "mean_KOA": 0.0155,
+   "log2_diff": -0.5938,
+   "auc_RA_vs_KOA": 0.499,
+   "p": 0.8508
+  },
+  {
+   "cell_type": "Macrophages_Monocytes",
+   "gene": "SLC39A8",
+   "n_RA": 690,
+   "n_KOA": 1045,
+   "mean_RA": 0.6768,
+   "mean_KOA": 0.1358,
+   "log2_diff": 2.3092,
+   "auc_RA_vs_KOA": 0.6944,
+   "p": 0.0
+  },
+  {
+   "cell_type": "FLS_Fibroblasts",
+   "gene": "SLC39A8",
+   "n_RA": 1903,
+   "n_KOA": 6032,
+   "mean_RA": 0.0974,
+   "mean_KOA": 0.1128,
+   "log2_diff": -0.21,
+   "auc_RA_vs_KOA": 0.486,
+   "p": 0.0032
+  },
+  {
+   "cell_type": "T_cells",
+   "gene": "SLC39A8",
+   "n_RA": 583,
+   "n_KOA": 95,
+   "mean_RA": 0.14,
+   "mean_KOA": 0.2005,
+   "log2_diff": -0.5153,
+   "auc_RA_vs_KOA": 0.4676,
+   "p": 0.0504
+  },
+  {
+   "cell_type": "Endothelial",
+   "gene": "SLC39A8",
+   "n_RA": 844,
+   "n_KOA": 304,
+   "mean_RA": 0.0342,
+   "mean_KOA": 0.0421,
+   "log2_diff": -0.2911,
+   "auc_RA_vs_KOA": 0.4888,
+   "p": 0.1312
+  }
+ ],
+ "mr": {
+  "n_snps": 38,
+  "or_ivw": 1.0072651068718237,
+  "l95": 0.9862068706975208,
+  "u95": 1.0287729944569493,
+  "p": 0.5018811736047254,
+  "se_ivw": 0.0107795823921728,
+  "or_detectable_80pct": 1.0306605616650193,
+  "or_excluded_above": 1.0287729944569493
+ },
+ "protein": [
+  {
+   "gene": "NFIC",
+   "detected": true,
+   "n_quant": 23,
+   "mean_lining": 12.5916,
+   "mean_sublining": 12.9336,
+   "log2_LS": -0.342,
+   "t": -3.8453,
+   "p": 0.0049,
+   "n_pairs": 9
+  },
+  {
+   "gene": "S100A9",
+   "detected": true,
+   "n_quant": 22,
+   "mean_lining": 15.4995,
+   "mean_sublining": 14.7006,
+   "log2_LS": 0.7989,
+   "t": 3.5107,
+   "p": 0.0098,
+   "n_pairs": 8
+  },
+  {
+   "gene": "TFRC",
+   "detected": true,
+   "n_quant": 18,
+   "mean_lining": 12.0389,
+   "mean_sublining": 11.9726,
+   "log2_LS": 0.0663,
+   "t": 0.2752,
+   "p": 0.7924,
+   "n_pairs": 7
+  },
+  {
+   "gene": "MMP3",
+   "detected": true,
+   "n_quant": 19,
+   "mean_lining": 12.9977,
+   "mean_sublining": 13.1481,
+   "log2_LS": -0.1505,
+   "t": -0.8261,
+   "p": 0.4404,
+   "n_pairs": 7
+  },
+  {
+   "gene": "MMP1",
+   "detected": true,
+   "n_quant": 10,
+   "mean_lining": 11.843,
+   "mean_sublining": 11.3336,
+   "log2_LS": 0.5094,
+   "t": 1.9534,
+   "p": 0.19,
+   "n_pairs": 3
+  },
+  {
+   "gene": "COL2A1",
+   "detected": true,
+   "n_quant": 24,
+   "mean_lining": 17.6472,
+   "mean_sublining": 17.1942,
+   "log2_LS": 0.453,
+   "t": 0.9337,
+   "p": 0.3748,
+   "n_pairs": 10
+  },
+  {
+   "gene": "ADAMTS5",
+   "detected": true,
+   "n_quant": 3,
+   "mean_lining": NaN,
+   "mean_sublining": NaN,
+   "log2_LS": NaN,
+   "t": NaN,
+   "p": NaN,
+   "n_pairs": 0
+  },
+  {
+   "gene": "SLC39A8",
+   "detected": false,
+   "n_quant": 0,
+   "mean_lining": NaN,
+   "mean_sublining": NaN,
+   "log2_LS": NaN,
+   "t": NaN,
+   "p": NaN,
+   "n_pairs": 0
+  },
+  {
+   "gene": "ZIP8",
+   "detected": false,
+   "n_quant": 0,
+   "mean_lining": NaN,
+   "mean_sublining": NaN,
+   "log2_LS": NaN,
+   "t": NaN,
+   "p": NaN,
+   "n_pairs": 0
+  }
+ ],
+ "protein_pairs": {}
+}

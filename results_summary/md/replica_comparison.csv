@@ -1,0 +1,7 @@
+ligand,run,rmsd_mean_A,rmsd_max_A,com_drift_mean_A,contacts_mean,pct_ge1,pct_ge2,final_contacts,dist_mean_nm,dist_first5_nm,dist_last5_nm,mm_mean_kjmol,mm_sd_kjmol,lj_mean_kjmol,coul_mean_kjmol
+Tasquinimod,R1,2.03,4.95,1.15,1.22,84.3,38.0,CYS310;HIS314,0.71,0.67,0.76,-137.8,42.2,-143.2,5.4
+Tasquinimod,R2,3.83,5.58,3.03,0.92,76.4,15.8,CYS310,0.97,0.79,1.07,-201.4,17.3,-135.4,-66.0
+Meloxicam,R1,3.03,4.37,1.92,0.8,77.0,2.8,none,1.08,1.04,1.12,-195.5,30.1,-128.2,-67.3
+Meloxicam,R2,1.8,3.22,1.53,0.9,89.7,0.5,HIS314,1.06,1.06,1.05,-195.1,18.0,-149.8,-45.3
+Deferasirox,R1,2.71,4.27,2.14,0.65,50.1,14.5,CYS310,1.28,1.34,1.25,-226.6,14.6,-87.0,-139.7
+Deferasirox,R2,2.04,4.33,1.38,0.48,37.7,10.5,CYS310,1.33,1.35,1.28,-233.9,15.2,-89.0,-144.9

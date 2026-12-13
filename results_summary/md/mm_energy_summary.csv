@@ -1,0 +1,4 @@
+ligand,n_frames,e_mm_mean_kjmol,e_mm_sd_kjmol,e_lj_mean_kjmol,e_coul_mean_kjmol
+Tasquinimod,100,-137.8,42.2,-143.2,5.4
+Meloxicam,100,-195.5,30.1,-128.2,-67.3
+Deferasirox,100,-226.6,14.6,-87.0,-139.7

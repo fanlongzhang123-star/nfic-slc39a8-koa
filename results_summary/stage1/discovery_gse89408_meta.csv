@@ -1,0 +1,219 @@
+GSM,title,sample_col,char_0,char_1,char_2,char_3,group_detail,group
+GSM2370970,healthy tissue 1,normal_tissue_1,Sex: M,age: 13,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370971,healthy tissue 2,normal_tissue_2,Sex: F,age: 32,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370972,healthy tissue 3,normal_tissue_3,Sex: M,age: 22,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370973,healthy tissue 4,normal_tissue_4,Sex: M,age: 47,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370974,healthy tissue 5,normal_tissue_5,Sex: M,age: 27,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370975,healthy tissue 6,normal_tissue_6,Sex: M,age: 47,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370976,healthy tissue 7,normal_tissue_7,Sex: F,age: 32,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370977,healthy tissue 8,normal_tissue_8,Sex: F,age: 31,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370978,healthy tissue 9,normal_tissue_9,Sex: F,age: 15,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370979,healthy tissue 10,normal_tissue_10,Sex: M,age: 66,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370980,healthy tissue 11,normal_tissue_11,Sex: M,age: 28,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370981,healthy tissue 12,normal_tissue_12,Sex: M,age: 63,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370982,healthy tissue 13,normal_tissue_13,Sex: M,age: 15,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370983,healthy tissue 14,normal_tissue_14,Sex: F,age: 55,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370984,healthy tissue 15,normal_tissue_15,Sex: F,age: 56,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370985,healthy tissue 16,normal_tissue_16,Sex: F,age: 32,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370986,healthy tissue 17,normal_tissue_17,Sex: F,age: 31,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370987,healthy tissue 18,normal_tissue_18,Sex: F,age: 73,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370988,healthy tissue 19,normal_tissue_19,Sex: M,age: 20,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370989,healthy tissue 20,normal_tissue_20,Sex: F,age: 42,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370990,healthy tissue 21,normal_tissue_21,Sex: M,age: 33,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370991,healthy tissue 22,normal_tissue_22,Sex: M,age: 20,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370992,healthy tissue 23,normal_tissue_23,Sex: F,age: 52,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370993,healthy tissue 24,normal_tissue_24,Sex: F,age: 24,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370994,healthy tissue 25,normal_tissue_25,Sex: F,age: 28,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370995,healthy tissue 26,normal_tissue_26,Sex: M,age: 29,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370996,healthy tissue 27,normal_tissue_27,Sex: F,age: 23,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370997,healthy tissue 28,normal_tissue_28,Sex: M,age: 29,disease: Normal,acpa positivity: NA,Normal,Normal
+GSM2370998,osteoarthritis tissue 1,OA_tissue_1,Sex: M,age: 33,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2370999,osteoarthritis tissue 2,OA_tissue_2,Sex: F,age: 46,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371000,osteoarthritis tissue 3,OA_tissue_3,Sex: F,age: 58,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371001,osteoarthritis tissue 4,OA_tissue_4,Sex: M,age: 63,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371002,osteoarthritis tissue 5,OA_tissue_5,Sex: M,age: 48,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371003,osteoarthritis tissue 6,OA_tissue_6,Sex: M,age: 17,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371004,osteoarthritis tissue 7,OA_tissue_7,Sex: F,age: 77,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371005,osteoarthritis tissue 8,OA_tissue_8,Sex: F,age: 69,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371006,osteoarthritis tissue 9,OA_tissue_9,Sex: M,age: 60,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371007,osteoarthritis tissue 10,OA_tissue_10,Sex: F,age: 51,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371008,osteoarthritis tissue 11,OA_tissue_11,Sex: M,age: 19,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371009,osteoarthritis tissue 12,OA_tissue_12,Sex: F,age: 60,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371010,osteoarthritis tissue 13,OA_tissue_13,Sex: F,age: 63,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371011,osteoarthritis tissue 14,OA_tissue_14,Sex: M,age: 19,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371012,osteoarthritis tissue 15,OA_tissue_15,Sex: F,age: 53,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371013,osteoarthritis tissue 16,OA_tissue_16,Sex: M,age: NA,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371014,osteoarthritis tissue 17,OA_tissue_17,Sex: F,age: NA,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371015,osteoarthritis tissue 18,OA_tissue_18,Sex: F,age: NA,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371016,osteoarthritis tissue 19,OA_tissue_19,Sex: F,age: NA,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371017,osteoarthritis tissue 20,OA_tissue_20,Sex: F,age: NA,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371018,osteoarthritis tissue 21,OA_tissue_21,Sex: F,age: NA,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371019,osteoarthritis tissue 22,OA_tissue_22,Sex: M,age: NA,disease: Osteoarthritis,acpa positivity: NA,OA,OA
+GSM2371020,arthralgia tissue 1,AG_tissue_1,Sex: F,age: 38,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371021,arthralgia tissue 2,AG_tissue_2,Sex: M,age: NA,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371022,arthralgia tissue 3,AG_tissue_3,Sex: F,age: 55,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371023,arthralgia tissue 4,AG_tissue_4,Sex: F,age: 64,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371024,arthralgia tissue 5,AG_tissue_5,Sex: F,age: 66,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371025,arthralgia tissue 6,AG_tissue_6,Sex: F,age: 33,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371026,arthralgia tissue 7,AG_tissue_7,Sex: F,age: 60,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371027,arthralgia tissue 8,AG_tissue_8,Sex: F,age: NA,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371028,arthralgia tissue 9,AG_tissue_9,Sex: M,age: 49,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371029,arthralgia tissue 10,AG_tissue_10,Sex: F,age: 55,disease: Arthralgia,acpa positivity: Positive,Arthralgia,Arthralgia
+GSM2371030,undifferentiated arthritis tissue 1,undiff_tissue_1,Sex: F,age: NA,disease: Undifferentiated arthritis,acpa positivity: Positive,UA,UA
+GSM2371031,undifferentiated arthritis tissue 2,undiff_tissue_2,Sex: F,age: NA,disease: Undifferentiated arthritis,acpa positivity: Positive,UA,UA
+GSM2371032,undifferentiated arthritis tissue 3,undiff_tissue_3,Sex: F,age: NA,disease: Undifferentiated arthritis,acpa positivity: Positive,UA,UA
+GSM2371033,undifferentiated arthritis tissue 4,undiff_tissue_4,Sex: F,age: NA,disease: Undifferentiated arthritis,acpa positivity: Positive,UA,UA
+GSM2371034,undifferentiated arthritis tissue 5,undiff_tissue_5,Sex: M,age: NA,disease: Undifferentiated arthritis,acpa positivity: Positive,UA,UA
+GSM2371035,undifferentiated arthritis tissue 6,undiff_tissue_6,Sex: F,age: NA,disease: Undifferentiated arthritis,acpa positivity: Positive,UA,UA
+GSM2371036,rheumatoid arthritis tissue 1,RA_tissue_1,Sex: M,age: 48,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371037,rheumatoid arthritis tissue 2,RA_tissue_2,Sex: F,age: 72,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371038,rheumatoid arthritis tissue 3,RA_tissue_3,Sex: M,age: 68,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371039,rheumatoid arthritis tissue 4,RA_tissue_4,Sex: M,age: 67,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371040,rheumatoid arthritis tissue 5,RA_tissue_5,Sex: F,age: 44,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371041,rheumatoid arthritis tissue 6,RA_tissue_6,Sex: M,age: 33,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371042,rheumatoid arthritis tissue 7,RA_tissue_7,Sex: M,age: 39,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371043,rheumatoid arthritis tissue 8,RA_tissue_8,Sex: F,age: 46,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371044,rheumatoid arthritis tissue 9,RA_tissue_9,Sex: F,age: 57,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371045,rheumatoid arthritis tissue 10,RA_tissue_10,Sex: F,age: 53,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371046,rheumatoid arthritis tissue 11,RA_tissue_11,Sex: F,age: 33,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371047,rheumatoid arthritis tissue 12,RA_tissue_12,Sex: M,age: 33,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371048,rheumatoid arthritis tissue 13,RA_tissue_13,Sex: M,age: 56,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371049,rheumatoid arthritis tissue 14,RA_tissue_14,Sex: M,age: 63,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371050,rheumatoid arthritis tissue 15,RA_tissue_15,Sex: M,age: 49,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371051,rheumatoid arthritis tissue 16,RA_tissue_16,Sex: M,age: 55,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371052,rheumatoid arthritis tissue 17,RA_tissue_17,Sex: F,age: 55,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371053,rheumatoid arthritis tissue 18,RA_tissue_18,Sex: M,age: 60,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371054,rheumatoid arthritis tissue 19,RA_tissue_19,Sex: F,age: 35,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371055,rheumatoid arthritis tissue 20,RA_tissue_20,Sex: F,age: 79,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371056,rheumatoid arthritis tissue 21,RA_tissue_21,Sex: M,age: 50,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371057,rheumatoid arthritis tissue 22,RA_tissue_22,Sex: M,age: 41,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371058,rheumatoid arthritis tissue 23,RA_tissue_23,Sex: F,age: 39,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371059,rheumatoid arthritis tissue 24,RA_tissue_24,Sex: F,age: 60,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371060,rheumatoid arthritis tissue 25,RA_tissue_25,Sex: F,age: 37,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371061,rheumatoid arthritis tissue 26,RA_tissue_26,Sex: M,age: 88,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371062,rheumatoid arthritis tissue 27,RA_tissue_27,Sex: M,age: 89,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371063,rheumatoid arthritis tissue 28,RA_tissue_28,Sex: F,age: 71,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371064,rheumatoid arthritis tissue 29,RA_tissue_29,Sex: F,age: 27,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371065,rheumatoid arthritis tissue 30,RA_tissue_30,Sex: M,age: 67,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371066,rheumatoid arthritis tissue 31,RA_tissue_31,Sex: F,age: 73,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371067,rheumatoid arthritis tissue 32,RA_tissue_32,Sex: M,age: 33,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371068,rheumatoid arthritis tissue 33,RA_tissue_33,Sex: F,age: 59,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371069,rheumatoid arthritis tissue 34,RA_tissue_34,Sex: F,age: 49,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371070,rheumatoid arthritis tissue 35,RA_tissue_35,Sex: F,age: 64,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371071,rheumatoid arthritis tissue 36,RA_tissue_36,Sex: M,age: 76,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371072,rheumatoid arthritis tissue 37,RA_tissue_37,Sex: M,age: 73,disease: Rheumatoid arthritis (early),acpa positivity: Negative,RA_early,RA
+GSM2371073,rheumatoid arthritis tissue 38,RA_tissue_38,Sex: F,age: 54,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371074,rheumatoid arthritis tissue 39,RA_tissue_39,Sex: F,age: 39,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371075,rheumatoid arthritis tissue 40,RA_tissue_40,Sex: F,age: 32,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371076,rheumatoid arthritis tissue 41,RA_tissue_41,Sex: F,age: 53,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371077,rheumatoid arthritis tissue 42,RA_tissue_42,Sex: F,age: 62,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371078,rheumatoid arthritis tissue 43,RA_tissue_43,Sex: M,age: 51,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371079,rheumatoid arthritis tissue 44,RA_tissue_44,Sex: F,age: 61,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371080,rheumatoid arthritis tissue 45,RA_tissue_45,Sex: F,age: 48,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371081,rheumatoid arthritis tissue 46,RA_tissue_46,Sex: F,age: 46,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371082,rheumatoid arthritis tissue 47,RA_tissue_47,Sex: F,age: 54,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371083,rheumatoid arthritis tissue 48,RA_tissue_48,Sex: M,age: 49,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371084,rheumatoid arthritis tissue 49,RA_tissue_49,Sex: F,age: 88,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371085,rheumatoid arthritis tissue 50,RA_tissue_50,Sex: F,age: 25,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371086,rheumatoid arthritis tissue 51,RA_tissue_51,Sex: F,age: 61,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371087,rheumatoid arthritis tissue 52,RA_tissue_52,Sex: F,age: 93,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371088,rheumatoid arthritis tissue 53,RA_tissue_53,Sex: M,age: 76,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371089,rheumatoid arthritis tissue 54,RA_tissue_54,Sex: M,age: 65,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371090,rheumatoid arthritis tissue 55,RA_tissue_55,Sex: F,age: 79,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371091,rheumatoid arthritis tissue 56,RA_tissue_56,Sex: F,age: 41,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371092,rheumatoid arthritis tissue 57,RA_tissue_57,Sex: M,age: 69,disease: Rheumatoid arthritis (early),acpa positivity: Positive,RA_early,RA
+GSM2371093,rheumatoid arthritis tissue 58,RA_tissue_58,Sex: F,age: 27,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371094,rheumatoid arthritis tissue 59,RA_tissue_59,Sex: F,age: 52,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371095,rheumatoid arthritis tissue 60,RA_tissue_60,Sex: F,age: 33,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371096,rheumatoid arthritis tissue 61,RA_tissue_61,Sex: M,age: 51,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371097,rheumatoid arthritis tissue 62,RA_tissue_62,Sex: F,age: 24,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371098,rheumatoid arthritis tissue 63,RA_tissue_63,Sex: F,age: 43,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371099,rheumatoid arthritis tissue 64,RA_tissue_64,Sex: F,age: 32,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371100,rheumatoid arthritis tissue 65,RA_tissue_65,Sex: F,age: 58,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371101,rheumatoid arthritis tissue 66,RA_tissue_66,Sex: M,age: 80,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371102,rheumatoid arthritis tissue 67,RA_tissue_67,Sex: F,age: 69,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371103,rheumatoid arthritis tissue 68,RA_tissue_68,Sex: F,age: 63,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371104,rheumatoid arthritis tissue 69,RA_tissue_69,Sex: F,age: 42,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371105,rheumatoid arthritis tissue 70,RA_tissue_70,Sex: F,age: 27,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371106,rheumatoid arthritis tissue 71,RA_tissue_71,Sex: F,age: 65,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371107,rheumatoid arthritis tissue 72,RA_tissue_72,Sex: F,age: 40,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371108,rheumatoid arthritis tissue 73,RA_tissue_73,Sex: F,age: 64,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371109,rheumatoid arthritis tissue 74,RA_tissue_74,Sex: F,age: 48,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371110,rheumatoid arthritis tissue 75,RA_tissue_75,Sex: F,age: 44,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371111,rheumatoid arthritis tissue 76,RA_tissue_76,Sex: F,age: 32,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371112,rheumatoid arthritis tissue 77,RA_tissue_77,Sex: F,age: 40,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371113,rheumatoid arthritis tissue 78,RA_tissue_78,Sex: F,age: 58,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371114,rheumatoid arthritis tissue 79,RA_tissue_79,Sex: F,age: 54,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371115,rheumatoid arthritis tissue 80,RA_tissue_80,Sex: F,age: 43,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371116,rheumatoid arthritis tissue 81,RA_tissue_81,Sex: F,age: 48,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371117,rheumatoid arthritis tissue 82,RA_tissue_82,Sex: M,age: 59,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371118,rheumatoid arthritis tissue 83,RA_tissue_83,Sex: F,age: 73,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371119,rheumatoid arthritis tissue 84,RA_tissue_84,Sex: F,age: 47,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371120,rheumatoid arthritis tissue 85,RA_tissue_85,Sex: F,age: 71,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371121,rheumatoid arthritis tissue 86,RA_tissue_86,Sex: F,age: 37,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371122,rheumatoid arthritis tissue 87,RA_tissue_87,Sex: F,age: 53,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371123,rheumatoid arthritis tissue 88,RA_tissue_88,Sex: F,age: 61,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371124,rheumatoid arthritis tissue 89,RA_tissue_89,Sex: F,age: 48,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371125,rheumatoid arthritis tissue 90,RA_tissue_90,Sex: F,age: 55,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371126,rheumatoid arthritis tissue 91,RA_tissue_91,Sex: F,age: 72,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371127,rheumatoid arthritis tissue 92,RA_tissue_92,Sex: F,age: 42,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371128,rheumatoid arthritis tissue 93,RA_tissue_93,Sex: M,age: 61,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371129,rheumatoid arthritis tissue 94,RA_tissue_94,Sex: F,age: 66,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371130,rheumatoid arthritis tissue 95,RA_tissue_95,Sex: F,age: 42,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371131,rheumatoid arthritis tissue 96,RA_tissue_96,Sex: F,age: 66,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371132,rheumatoid arthritis tissue 97,RA_tissue_97,Sex: M,age: 65,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371133,rheumatoid arthritis tissue 98,RA_tissue_98,Sex: F,age: 50,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371134,rheumatoid arthritis tissue 99,RA_tissue_99,Sex: F,age: 63,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371135,rheumatoid arthritis tissue 100,RA_tissue_100,Sex: F,age: 58,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371136,rheumatoid arthritis tissue 101,RA_tissue_101,Sex: M,age: 53,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371137,rheumatoid arthritis tissue 102,RA_tissue_102,Sex: F,age: 54,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371138,rheumatoid arthritis tissue 103,RA_tissue_103,Sex: F,age: 66,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371139,rheumatoid arthritis tissue 104,RA_tissue_104,Sex: F,age: 62,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371140,rheumatoid arthritis tissue 105,RA_tissue_105,Sex: M,age: 55,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371141,rheumatoid arthritis tissue 106,RA_tissue_106,Sex: M,age: 56,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371142,rheumatoid arthritis tissue 107,RA_tissue_107,Sex: M,age: 56,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371143,rheumatoid arthritis tissue 108,RA_tissue_108,Sex: M,age: 52,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371144,rheumatoid arthritis tissue 109,RA_tissue_109,Sex: F,age: 60,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371145,rheumatoid arthritis tissue 110,RA_tissue_110,Sex: F,age: 52,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371146,rheumatoid arthritis tissue 111,RA_tissue_111,Sex: F,age: 59,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371147,rheumatoid arthritis tissue 112,RA_tissue_112,Sex: F,age: 35,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371148,rheumatoid arthritis tissue 113,RA_tissue_113,Sex: F,age: 61,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371149,rheumatoid arthritis tissue 114,RA_tissue_114,Sex: F,age: 85,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371150,rheumatoid arthritis tissue 115,RA_tissue_115,Sex: F,age: 71,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371151,rheumatoid arthritis tissue 116,RA_tissue_116,Sex: M,age: 31,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371152,rheumatoid arthritis tissue 117,RA_tissue_117,Sex: M,age: 52,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371153,rheumatoid arthritis tissue 118,RA_tissue_118,Sex: M,age: 73,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371154,rheumatoid arthritis tissue 119,RA_tissue_119,Sex: F,age: 53,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371155,rheumatoid arthritis tissue 120,RA_tissue_120,Sex: F,age: 47,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371156,rheumatoid arthritis tissue 121,RA_tissue_121,Sex: M,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371157,rheumatoid arthritis tissue 122,RA_tissue_122,Sex: F,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371158,rheumatoid arthritis tissue 123,RA_tissue_123,Sex: F,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371159,rheumatoid arthritis tissue 124,RA_tissue_124,Sex: M,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371160,rheumatoid arthritis tissue 125,RA_tissue_125,Sex: F,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371161,rheumatoid arthritis tissue 126,RA_tissue_126,Sex: F,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371162,rheumatoid arthritis tissue 127,RA_tissue_127,Sex: M,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371163,rheumatoid arthritis tissue 128,RA_tissue_128,Sex: F,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371164,rheumatoid arthritis tissue 129,RA_tissue_129,Sex: M,age: 29,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371165,rheumatoid arthritis tissue 130,RA_tissue_130,Sex: M,age: 62,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371166,rheumatoid arthritis tissue 131,RA_tissue_131,Sex: F,age: 63,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371167,rheumatoid arthritis tissue 132,RA_tissue_132,Sex: F,age: 47,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371168,rheumatoid arthritis tissue 133,RA_tissue_133,Sex: F,age: 45,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371169,rheumatoid arthritis tissue 134,RA_tissue_134,Sex: F,age: 24,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371170,rheumatoid arthritis tissue 135,RA_tissue_135,Sex: M,age: 53,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371171,rheumatoid arthritis tissue 136,RA_tissue_136,Sex: F,age: 57,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371172,rheumatoid arthritis tissue 137,RA_tissue_137,Sex: F,age: 65,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371173,rheumatoid arthritis tissue 138,RA_tissue_138,Sex: F,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371174,rheumatoid arthritis tissue 139,RA_tissue_139,Sex: F,age: 48,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371175,rheumatoid arthritis tissue 140,RA_tissue_140,Sex: F,age: 75,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371176,rheumatoid arthritis tissue 141,RA_tissue_141,Sex: M,age: 44,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371177,rheumatoid arthritis tissue 142,RA_tissue_142,Sex: F,age: 57,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371178,rheumatoid arthritis tissue 143,RA_tissue_143,Sex: M,age: 65,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371179,rheumatoid arthritis tissue 144,RA_tissue_144,Sex: F,age: 52,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371180,rheumatoid arthritis tissue 145,RA_tissue_145,Sex: F,age: 65,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371181,rheumatoid arthritis tissue 146,RA_tissue_146,Sex: F,age: 64,disease: Rheumatoid arthritis (established),acpa positivity: Positive,RA_established,RA
+GSM2371182,rheumatoid arthritis tissue 147,RA_tissue_147,Sex: F,age: 75,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371183,rheumatoid arthritis tissue 148,RA_tissue_148,Sex: M,age: 50,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371184,rheumatoid arthritis tissue 149,RA_tissue_149,Sex: F,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371185,rheumatoid arthritis tissue 150,RA_tissue_150,Sex: F,age: 79,disease: Rheumatoid arthritis (established),acpa positivity: Negative,RA_established,RA
+GSM2371186,rheumatoid arthritis tissue 151,RA_tissue_151,Sex: F,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA
+GSM2371187,rheumatoid arthritis tissue 152,RA_tissue_152,Sex: F,age: NA,disease: Rheumatoid arthritis (established),acpa positivity: NA,RA_established,RA

@@ -1,0 +1,4 @@
+system,ligand,n_frames,e_mm_mean_kjmol,e_mm_sd_kjmol,e_lj_mean_kjmol,e_coul_mean_kjmol
+TasquinimodFL_R2,Tasquinimod,100,-201.4,17.3,-135.4,-66.0
+MeloxicamFL_R2,Meloxicam,100,-195.1,18.0,-149.8,-45.3
+DeferasiroxFL_R2,Deferasirox,100,-233.9,15.2,-89.0,-144.9

@@ -1,0 +1,4 @@
+ligand,ns,rmsd_mean_A,rmsd_max_A,com_mean_A,contacts_mean,pct_ge1,pct_ge2
+Tasquinimod,20.0,2.03,4.95,1.15,1.22,84,38
+Meloxicam,20.0,3.03,4.37,1.92,0.8,77,3
+Deferasirox,20.0,2.71,4.27,2.14,0.65,50,14

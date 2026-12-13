@@ -1,0 +1,41 @@
+# large public data / derived matrices
+*.csv.gz
+*.tsv.gz
+*.h5ad
+*.h5
+*.npy
+*.npz
+
+# MD artefacts
+*.dcd
+*.xml
+*.pdb
+*.pdbqt
+*.mol2
+*.sdf
+systems/
+
+# raw and interim data
+data/
+figures/
+results/
+_versions/
+submission_package/
+submission_JTM/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local machine files
+*.log
+*.exe

@@ -1,0 +1,669 @@
+{
+ "scripts": [
+  {
+   "file": "add_graphical_abstract.py",
+   "bytes": 5105
+  },
+  {
+   "file": "analyze_docking_interactions.py",
+   "bytes": 13867
+  },
+  {
+   "file": "build_figure_s8.py",
+   "bytes": 2908
+  },
+  {
+   "file": "build_supplementary_tables.py",
+   "bytes": 20670
+  },
+  {
+   "file": "download_bulk_and_probe.py",
+   "bytes": 3335
+  },
+  {
+   "file": "download_eqtl_cs.py",
+   "bytes": 3751
+  },
+  {
+   "file": "download_references.py",
+   "bytes": 3638
+  },
+  {
+   "file": "download_scrna.py",
+   "bytes": 2449
+  },
+  {
+   "file": "export_docx_submission_bundle.py",
+   "bytes": 11025
+  },
+  {
+   "file": "export_plot_caches.py",
+   "bytes": 11476
+  },
+  {
+   "file": "fetch_docking_and_ligands.py",
+   "bytes": 4982
+  },
+  {
+   "file": "generate_manuscript_figures.py",
+   "bytes": 64790
+  },
+  {
+   "file": "generate_supplementary_figures.py",
+   "bytes": 22972
+  },
+  {
+   "file": "inspect_slc39a8_pore.py",
+   "bytes": 991
+  },
+  {
+   "file": "option_a_deep_analysis.py",
+   "bytes": 23003
+  },
+  {
+   "file": "option_a_fetch.py",
+   "bytes": 6683
+  },
+  {
+   "file": "option_a_fetch_rep.py",
+   "bytes": 2132
+  },
+  {
+   "file": "render_pymol_3d.py",
+   "bytes": 5821
+  },
+  {
+   "file": "run_slc39a8_docking.py",
+   "bytes": 12641
+  },
+  {
+   "file": "stage10_hardening.py",
+   "bytes": 4308
+  },
+  {
+   "file": "stage10b_hardening_stats.py",
+   "bytes": 8385
+  },
+  {
+   "file": "stage10c_composition.py",
+   "bytes": 2657
+  },
+  {
+   "file": "stage10d_protein_pairs.py",
+   "bytes": 1220
+  },
+  {
+   "file": "stage10e_supp_figures.py",
+   "bytes": 5750
+  },
+  {
+   "file": "stage10f_perm_arrays.py",
+   "bytes": 2260
+  },
+  {
+   "file": "stage11_revise_EN.py",
+   "bytes": 12746
+  },
+  {
+   "file": "stage11b_cleanup_EN.py",
+   "bytes": 997
+  },
+  {
+   "file": "stage11c_revise_ZH.py",
+   "bytes": 11169
+  },
+  {
+   "file": "stage11d_supplement.py",
+   "bytes": 2727
+  },
+  {
+   "file": "stage11e_package.py",
+   "bytes": 282
+  },
+  {
+   "file": "stage11f_polish.py",
+   "bytes": 1569
+  },
+  {
+   "file": "stage11g_table_fix.py",
+   "bytes": 1255
+  },
+  {
+   "file": "stage12_frontmatter_EN.py",
+   "bytes": 6808
+  },
+  {
+   "file": "stage12_frontmatter_ZH.py",
+   "bytes": 5933
+  },
+  {
+   "file": "stage13_package.py",
+   "bytes": 7774
+  },
+  {
+   "file": "stage13b_verify.py",
+   "bytes": 668
+  },
+  {
+   "file": "stage13c_fix.py",
+   "bytes": 1175
+  },
+  {
+   "file": "stage14_EN_v14.py",
+   "bytes": 7321
+  },
+  {
+   "file": "stage14_ZH_v12.py",
+   "bytes": 6724
+  },
+  {
+   "file": "stage15_package2.py",
+   "bytes": 7173
+  },
+  {
+   "file": "stage15b_verify.py",
+   "bytes": 752
+  },
+  {
+   "file": "stage15c_bound.py",
+   "bytes": 2430
+  },
+  {
+   "file": "stage15d_zhbound.py",
+   "bytes": 786
+  },
+  {
+   "file": "stage16_title.py",
+   "bytes": 5403
+  },
+  {
+   "file": "stage16b_verify.py",
+   "bytes": 805
+  },
+  {
+   "file": "stage17_title.py",
+   "bytes": 5428
+  },
+  {
+   "file": "stage18_title.py",
+   "bytes": 5362
+  },
+  {
+   "file": "stage19_jtm_editorial_fixes.py",
+   "bytes": 18807
+  },
+  {
+   "file": "stage1_preprocess.py",
+   "bytes": 17356
+  },
+  {
+   "file": "stage20_logic_chain_reinforcement.py",
+   "bytes": 18846
+  },
+  {
+   "file": "stage21_external_immune_coupling.py",
+   "bytes": 6492
+  },
+  {
+   "file": "stage2_immune_infiltration.py",
+   "bytes": 17937
+  },
+  {
+   "file": "stage3_bulk_screening.py",
+   "bytes": 22579
+  },
+  {
+   "file": "stage3_scrna_integration.py",
+   "bytes": 21464
+  },
+  {
+   "file": "stage3_upstream_regulators.py",
+   "bytes": 15340
+  },
+  {
+   "file": "stage4_fetch_fast.py",
+   "bytes": 7858
+  },
+  {
+   "file": "stage4_fetch_genetic_data.py",
+   "bytes": 7022
+  },
+  {
+   "file": "stage4_fetch_immune_and_ld.py",
+   "bytes": 8164
+  },
+  {
+   "file": "stage4_heidi_and_mediation.py",
+   "bytes": 12166
+  },
+  {
+   "file": "stage4_part1_ra_koa_and_cs_mr.py",
+   "bytes": 13700
+  },
+  {
+   "file": "stage4_smr_coloc_cis_mr.py",
+   "bytes": 10125
+  },
+  {
+   "file": "stage5_external_validation.py",
+   "bytes": 7019
+  },
+  {
+   "file": "stage5_fetch_druggability.py",
+   "bytes": 4833
+  },
+  {
+   "file": "stage5_final_synthesis.py",
+   "bytes": 11930
+  },
+  {
+   "file": "stage6_perturbation_validation.py",
+   "bytes": 20200
+  },
+  {
+   "file": "stage7_md_analysis.py",
+   "bytes": 13445
+  },
+  {
+   "file": "stage7_md_build.py",
+   "bytes": 12593
+  },
+  {
+   "file": "stage7_md_equilibrate.py",
+   "bytes": 3819
+  },
+  {
+   "file": "stage7_md_ligand_prep.py",
+   "bytes": 5537
+  },
+  {
+   "file": "stage7_md_receptor_full.py",
+   "bytes": 1758
+  },
+  {
+   "file": "stage7_md_receptor_prep.py",
+   "bytes": 3888
+  },
+  {
+   "file": "stage7_md_run.py",
+   "bytes": 7355
+  },
+  {
+   "file": "stage7_run_all.py",
+   "bytes": 2037
+  },
+  {
+   "file": "stage7b_graft_full_length.py",
+   "bytes": 18064
+  },
+  {
+   "file": "stage7c_full_ligand_prep.py",
+   "bytes": 4343
+  },
+  {
+   "file": "stage7d_report_systems.py",
+   "bytes": 1222
+  },
+  {
+   "file": "stage7e_interim_analysis.py",
+   "bytes": 8260
+  },
+  {
+   "file": "stage7f_ligand_retention.py",
+   "bytes": 4444
+  },
+  {
+   "file": "stage7g_ligand_compare.py",
+   "bytes": 4870
+  },
+  {
+   "file": "stage7h_mm_energy.py",
+   "bytes": 4260
+  },
+  {
+   "file": "stage7i_extract_frames.py",
+   "bytes": 1515
+  },
+  {
+   "file": "stage7i_pore_distance.py",
+   "bytes": 1789
+  },
+  {
+   "file": "stage7i_render_snapshots.py",
+   "bytes": 3463
+  },
+  {
+   "file": "stage7i_story_figure.py",
+   "bytes": 7849
+  },
+  {
+   "file": "stage7j_quantitative_traces.py",
+   "bytes": 3094
+  },
+  {
+   "file": "stage7l_replica_driver.py",
+   "bytes": 2016
+  },
+  {
+   "file": "stage7l_replica_run.py",
+   "bytes": 3705
+  },
+  {
+   "file": "stage7l_replica_status.py",
+   "bytes": 633
+  },
+  {
+   "file": "stage7m_compare.py",
+   "bytes": 2050
+  },
+  {
+   "file": "stage7m_pore_distance.py",
+   "bytes": 1570
+  },
+  {
+   "file": "stage7m_replica_energy.py",
+   "bytes": 3810
+  },
+  {
+   "file": "stage7n_md_dynamics_stats.py",
+   "bytes": 6682
+  },
+  {
+   "file": "stage7n_md_statistics.py",
+   "bytes": 5269
+  },
+  {
+   "file": "stage7n_summary.py",
+   "bytes": 5127
+  },
+  {
+   "file": "stage8_figure.py",
+   "bytes": 6383
+  },
+  {
+   "file": "stage8_merge_redock.py",
+   "bytes": 2520
+  },
+  {
+   "file": "stage8_pose_localisation.py",
+   "bytes": 3860
+  },
+  {
+   "file": "stage8_redock_full_length.py",
+   "bytes": 4862
+  },
+  {
+   "file": "stage9_multidonor_cartilage.py",
+   "bytes": 5670
+  },
+  {
+   "file": "tabix_http.py",
+   "bytes": 8150
+  }
+ ],
+ "results": [
+  {
+   "dir": "stage1",
+   "file": "discovery_gse89408_meta.csv",
+   "bytes": 31347
+  },
+  {
+   "dir": "stage1",
+   "file": "discovery_microarray_meta.csv",
+   "bytes": 5098
+  },
+  {
+   "dir": "stage1",
+   "file": "val_cart_gse114007_meta.csv",
+   "bytes": 2468
+  },
+  {
+   "dir": "stage1",
+   "file": "val_oa_gse82107_meta.csv",
+   "bytes": 386
+  },
+  {
+   "dir": "stage1",
+   "file": "val_ra_gse77298_meta.csv",
+   "bytes": 512
+  },
+  {
+   "dir": "stage2",
+   "file": "stage2_concordant_immune_cells.csv",
+   "bytes": 13111
+  },
+  {
+   "dir": "stage2",
+   "file": "stage2_immune_stats_all.csv",
+   "bytes": 32311
+  },
+  {
+   "dir": "stage2",
+   "file": "GSE89408_oa_subtypes.csv",
+   "bytes": 4064
+  },
+  {
+   "dir": "stage2",
+   "file": "Microarray_oa_subtypes.csv",
+   "bytes": 3273
+  },
+  {
+   "dir": "stage2",
+   "file": "GSE89408_ssgsea.csv",
+   "bytes": 110355
+  },
+  {
+   "dir": "stage2",
+   "file": "Microarray_ssgsea.csv",
+   "bytes": 33579
+  },
+  {
+   "dir": "stage3",
+   "file": "stage3_ml_feature_selection.csv",
+   "bytes": 36724
+  },
+  {
+   "dir": "stage3",
+   "file": "stage3_master_tf_regulons.csv",
+   "bytes": 104689
+  },
+  {
+   "dir": "stage3",
+   "file": "stage3_pathway_enrichment.csv",
+   "bytes": 12926
+  },
+  {
+   "dir": "stage3",
+   "file": "candidate_set_1.csv",
+   "bytes": 82101
+  },
+  {
+   "dir": "stage3",
+   "file": "stage3_lr_cartilage_axes.csv",
+   "bytes": 29134
+  },
+  {
+   "dir": "stage5",
+   "file": "external_immune_coupling_summary.json",
+   "bytes": 289
+  },
+  {
+   "dir": "stage5",
+   "file": "external_immune_coupling_tests.csv",
+   "bytes": 730
+  },
+  {
+   "dir": "stage5",
+   "file": "external_immune_coupling_group_means.csv",
+   "bytes": 223
+  },
+  {
+   "dir": "stage5",
+   "file": "external_immune_coupling_per_sample.csv",
+   "bytes": 3439
+  },
+  {
+   "dir": "stage5",
+   "file": "stage5_external_gene_validation.csv",
+   "bytes": 10228
+  },
+  {
+   "dir": "stage5",
+   "file": "stage5_composite_priority_ranking.csv",
+   "bytes": 7658
+  },
+  {
+   "dir": "stage5",
+   "file": "stage5_literature_novelty_audit.csv",
+   "bytes": 7963
+  },
+  {
+   "dir": "hardening",
+   "file": "composition_adjusted.csv",
+   "bytes": 685
+  },
+  {
+   "dir": "hardening",
+   "file": "composition_sensitivity.csv",
+   "bytes": 1147
+  },
+  {
+   "dir": "hardening",
+   "file": "null_calibration.json",
+   "bytes": 1753
+  },
+  {
+   "dir": "hardening",
+   "file": "hardening_report.json",
+   "bytes": 5719
+  },
+  {
+   "dir": "hardening",
+   "file": "protein_pairs.csv",
+   "bytes": 3839
+  },
+  {
+   "dir": "hardening",
+   "file": "protein_spatial_PXD062696.csv",
+   "bytes": 819
+  },
+  {
+   "dir": "hardening",
+   "file": "scrna_within_celltype.csv",
+   "bytes": 1634
+  },
+  {
+   "dir": "perturbation",
+   "file": "Table_S23_core_gene_perturbation.csv",
+   "bytes": 5226
+  },
+  {
+   "dir": "perturbation",
+   "file": "Table_S23b_module_gsea_and_cellcycle_sensitivity.csv",
+   "bytes": 1855
+  },
+  {
+   "dir": "perturbation",
+   "file": "GSE104793_IL1b_vs_Ctrl_gsea.csv",
+   "bytes": 375
+  },
+  {
+   "dir": "perturbation",
+   "file": "GSE104795_AdZIP8_vs_Ctrl_gsea.csv",
+   "bytes": 303
+  },
+  {
+   "dir": "docking",
+   "file": "slc39a8_vina_screening_results.csv",
+   "bytes": 5884
+  },
+  {
+   "dir": "docking",
+   "file": "slc39a8_3d_interactions.csv",
+   "bytes": 3905
+  },
+  {
+   "dir": "docking",
+   "file": "slc39a8_pore_residue_distances.csv",
+   "bytes": 1917
+  },
+  {
+   "dir": "docking",
+   "file": "ligand_library.csv",
+   "bytes": 4630
+  },
+  {
+   "dir": "docking_full",
+   "file": "redock_scores.csv",
+   "bytes": 4704
+  },
+  {
+   "dir": "docking_full",
+   "file": "pose_localisation.csv",
+   "bytes": 2223
+  },
+  {
+   "dir": "scrna",
+   "file": "gse104782_multidonor_summary.json",
+   "bytes": 5041
+  },
+  {
+   "dir": "md",
+   "file": "mm_energy_summary.csv",
+   "bytes": 203
+  },
+  {
+   "dir": "md",
+   "file": "mm_energy_summary_replica.csv",
+   "bytes": 261
+  },
+  {
+   "dir": "md",
+   "file": "contact_occupancy_statistics.csv",
+   "bytes": 1105
+  },
+  {
+   "dir": "md",
+   "file": "ligand_pore_distance.csv",
+   "bytes": 26262
+  },
+  {
+   "dir": "md",
+   "file": "ligand_pore_distance_replica.csv",
+   "bytes": 14886
+  },
+  {
+   "dir": "md",
+   "file": "replica_comparison.csv",
+   "bytes": 753
+  },
+  {
+   "dir": "md",
+   "file": "md_dynamics_statistics.csv",
+   "bytes": 1939
+  },
+  {
+   "dir": "md",
+   "file": "md_distance_replica_tests.csv",
+   "bytes": 366
+  },
+  {
+   "dir": "md",
+   "file": "mm_energy_replica_tests.csv",
+   "bytes": 424
+  },
+  {
+   "dir": "md",
+   "file": "ligand_retention_summary.csv",
+   "bytes": 203
+  }
+ ],
+ "missing": [],
+ "totals": {
+  "n_scripts": 100,
+  "n_results": 51,
+  "bytes": 1390525,
+  "mb": 1.33,
+  "skipped_scripts": 197
+ }
+}

@@ -1,0 +1,10 @@
+analysis,n,pearson_r,pearson_P,spearman_rho,spearman_P
+NFIC vs shared immune z | GSE77298+GSE82107 (n=40),40,-0.6394,8.944e-06,-0.6523,5.098e-06
+SLC39A8 vs shared immune z | GSE77298+GSE82107 (n=40),40,0.3344,0.03492,0.31,0.0516
+NFIC vs shared immune z | GSE82107 all (n=17),17,-0.4748,0.0541,-0.4859,0.04799
+SLC39A8 vs shared immune z | GSE82107 all (n=17),17,0.2624,0.3089,0.0196,0.9405
+NFIC vs shared immune z | GSE82107 OA only (n=10),10,-0.4434,0.1993,-0.5636,0.08972
+SLC39A8 vs shared immune z | GSE82107 OA only (n=10),10,0.4827,0.1576,0.0667,0.8548
+GSE82107 OA vs Normal | NFIC_z,17,0.0268,0.9546,,
+GSE82107 OA vs Normal | SLC39A8_z,17,-0.288,0.5415,,
+GSE82107 OA vs Normal | shared_immune_z,17,0.7064,0.06932,,

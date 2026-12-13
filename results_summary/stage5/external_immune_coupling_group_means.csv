@@ -1,0 +1,5 @@
+cohort,group,n,shared_immune_z_mean,NFIC_z_mean,SLC39A8_z_mean
+GSE77298,Normal,7,-0.8358,0.5003,-0.1581
+GSE77298,RA,16,0.3657,-0.2189,0.0692
+GSE82107,Normal,7,-0.4155,-0.0158,0.1694
+GSE82107,OA,10,0.2909,0.011,-0.1186

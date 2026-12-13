@@ -1,0 +1,16 @@
+{
+ "features": [
+  "Dendritic cells activated",
+  "B cells naive",
+  "B cells memory",
+  "Macrophages M2",
+  "Macrophages M1",
+  "Macrophages M0",
+  "Dendritic cells resting",
+  "Plasma cells",
+  "Th1_signature",
+  "Monocytes",
+  "Inflammatory_FLS_THY1"
+ ],
+ "n_total": 40
+}
