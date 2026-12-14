@@ -348,7 +348,7 @@ def make_fig_s4(core_df, gsea_df, up, dn):
         axB.set_ylim(-ymax, ymax)
         axB.set_xlabel(f"Gene rank by moderated $t$ ({N:,} mouse genes)")
         axB.set_ylabel("Running ES")
-        axB.set_title(f"B{k + 1}. {ds['short']} — Candidate_Set_1 Module Enrichment",
+        axB.set_title(f"B{k + 1}. {ds['short']} — Candidate set module enrichment",
                       loc="left", pad=6)
         axB.legend(loc="upper left", frameon=True)
         axB.grid(alpha=0.20)
@@ -398,7 +398,7 @@ def make_fig_s4(core_df, gsea_df, up, dn):
     xv, yv, common_ok = xv[ok], yv[ok], [g for g, o in zip(common, ok) if o]
     r_cc = stats.pearsonr(xv, yv)
     axD.scatter(xv, yv, s=16, color="#64748B", alpha=0.55, edgecolor="none",
-                label=f"Candidate_Set_1 orthologs (n = {len(xv)})")
+                label=f"Candidate-set orthologs (n = {len(xv)})")
     focus_pts = [(i, g) for i, g in enumerate(common_ok) if g in FOCUS]
     # Hand-tuned label offsets to prevent collision in the crowded origin region
     lbl_off = {

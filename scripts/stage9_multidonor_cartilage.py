@@ -44,9 +44,9 @@ adata = adata[:, adata.var.highly_variable].copy()
 sc.pp.scale(adata, max_value=10)
 sc.tl.pca(adata, n_comps=30, svd_solver="arpack")
 sc.external.pp.harmony_integrate(adata, "donor")
-sc.pp.neighbors(adata, n_neighbors=15, use_rep="X_pca_harmony")
-sc.tl.leiden(adata, resolution=0.5, key_added="leiden")
-sc.tl.umap(adata)
+sc.pp.neighbors(adata, n_neighbors=15, use_rep="X_pca_harmony", random_state=42)
+sc.tl.leiden(adata, resolution=0.5, key_added="leiden", random_state=42)
+sc.tl.umap(adata, random_state=42)
 
 markers = ["COL2A1","ACAN","COL1A1","COL1A2","MMP13","MMP3","ADAMTS5","SOX9","SLC39A8","NFIC","MKI67","PTPRC"]
 raw = adata.raw.to_adata()
@@ -77,10 +77,13 @@ out = {
 import json
 json.dump(out, open("results/scrna/gse104782_multidonor_summary.json", "w"), indent=1, ensure_ascii=False)
 adata.obs[["donor","sample","leiden","SLC39A8","NFIC","catabolic_score","anabolic_score"]].to_csv("results/scrna/gse104782_multidonor_cells.csv")
+pd.DataFrame({"UMAP_1": adata.obsm["X_umap"][:, 0], "UMAP_2": adata.obsm["X_umap"][:, 1],
+              "donor": adata.obs["donor"].values, "leiden": adata.obs["leiden"].values}).to_csv(
+    "results/scrna/gse104782_multidonor_umap.csv", index=False)
 print(json.dumps({k: v for k, v in out.items() if k != "cluster_marker_means"}, ensure_ascii=False, indent=1))
 
 # figure
-fig, axes = plt.subplots(2, 2, figsize=(12.6, 10.4))
+fig, axes = plt.subplots(2, 3, figsize=(18.2, 10.6))
 axes = axes.ravel()
 pal = sns.color_palette("Set2", len(donors))
 dmap = dict(zip(donors, pal))
@@ -105,6 +108,31 @@ axes[3].set_ylabel("Catabolic score (z)")
 axes[3].set_title("D. SLC39A8 vs catabolic score", loc="left", fontweight="bold")
 axes[3].text(0.97, 0.95, f"Spearman rho = {out['corr_slc_catabolic']:+.2f}", transform=axes[3].transAxes,
              ha="right", va="top", fontsize=8, bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#CBD5E1"))
+
+# E. NFIC vs catabolic score (cited in the main text)
+for d_ in donors:
+    m = (adata.obs["donor"] == d_).values
+    axes[4].scatter(adata.obs.loc[m, "NFIC"], adata.obs.loc[m, "catabolic_score"], s=4,
+                    color=dmap[d_], alpha=0.45, label=d_, rasterized=True)
+axes[4].set_xlabel("NFIC (log-norm)")
+axes[4].set_ylabel("Catabolic score (z)")
+axes[4].set_title("E. NFIC vs catabolic score", loc="left", fontweight="bold")
+axes[4].text(0.97, 0.95, f"Spearman rho = {out['corr_nfic_catabolic']:+.2f}",
+             transform=axes[4].transAxes, ha="right", va="top", fontsize=8,
+             bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="#CBD5E1"))
+
+# F. Cluster-level mean expression (SLC39A8 and NFIC)
+cl = cluster_mean.loc[sorted(cluster_mean.index, key=lambda x: int(x))] if all(
+    str(i).isdigit() for i in cluster_mean.index) else cluster_mean
+xi = np.arange(len(cl))
+axes[5].bar(xi - 0.19, cl["SLC39A8"], width=0.36, color="#DC2626", label="SLC39A8")
+axes[5].bar(xi + 0.19, cl["NFIC"], width=0.36, color="#0F766E", label="NFIC")
+axes[5].set_xticks(xi)
+axes[5].set_xticklabels(cl.index, fontsize=7)
+axes[5].set_xlabel("Leiden cluster")
+axes[5].set_ylabel("mean log-norm expression")
+axes[5].set_title("F. Cluster-level expression", loc="left", fontweight="bold")
+axes[5].legend(fontsize=7, frameon=False)
 for ax in axes:
     ax.spines[["top","right"]].set_visible(False)
 fig.tight_layout(h_pad=2.4, w_pad=2.6)
