@@ -1,10 +1,10 @@
-# NFIC loss and SLC39A8 (ZIP8) activation in inflammation-driven knee osteoarthritis
+﻿# NFIC loss and SLC39A8 (ZIP8) activation in inflammation-driven knee osteoarthritis
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160792.svg)](https://doi.org/10.5281/zenodo.25160792)
 
 Code and summary results for a purely computational study that integrates six public bulk  
-transcriptomic cohorts, tissue-separated single-cell RNA-seq, bidirectional Mendelian randomisation with  
-fine-mapped colocalisation, two public chondrocyte perturbation transcriptomes, AlphaFold2-based  
+transcriptomic cohorts, tissue-separated single-cell RNA-seq, bidirectional Mendelian randomisation with 
+fine-mapped colocalisation, LDSC cross-trait genetic correlation, two public chondrocyte perturbation transcriptomes, AlphaFold2-based  
 structure analysis, docking of a 42-compound library into the SLC39A8 transmembrane vestibule, and  
 explicit-membrane molecular dynamics of the full-length receptor.
 

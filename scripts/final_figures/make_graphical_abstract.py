@@ -221,7 +221,7 @@ def make_graphical_abstract():
     f_p1t = _load_font(14 * S, bold=True)
     f_p1s = _load_font(12 * S, bold=False)
     d2.text((258 * S, 681 * S), "Local Synovial–Cartilage Switch", fill=(17, 24, 39), font=f_p1t, anchor="mm")
-    d2.text((258 * S, 703 * S), "(Shared Polygenicity Not Tested)", fill=(51, 65, 85), font=f_p1s, anchor="mm")
+    d2.text((258 * S, 703 * S), "(Small Shared Polygenicity: rg = 0.058)", fill=(51, 65, 85), font=f_p1s, anchor="mm")
 
     # Panel 3 bottom card interior (uniform clean card fill + dynamically spaced bold/regular columns)
     d2.rounded_rectangle([918 * S, 608 * S, 1304 * S, 720 * S], radius=8 * S, fill=(247, 249, 252))
