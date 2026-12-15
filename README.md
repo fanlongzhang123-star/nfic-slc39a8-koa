@@ -1,6 +1,6 @@
-# NFIC loss and SLC39A8 (ZIP8) activation in inflammation-driven knee osteoarthritis
+﻿# NFIC loss and SLC39A8 (ZIP8) activation in inflammation-driven knee osteoarthritis
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160792.svg)](https://doi.org/10.5281/zenodo.25160792)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25220058.svg)](https://doi.org/10.5281/zenodo.25220058)
 
 Code and summary results for a purely computational study that integrates six public bulk  
 transcriptomic cohorts, tissue-separated single-cell RNA-seq, bidirectional Mendelian randomisation with 
@@ -119,7 +119,7 @@ Zenodo at first release and inserted here (and in the manuscript's Data and Code
 section):
 
 ```
-10.5281/zenodo.25160792
+10.5281/zenodo.25220058
 ```
 
 ## Contact
