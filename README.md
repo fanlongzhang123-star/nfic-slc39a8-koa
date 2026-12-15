@@ -1,4 +1,4 @@
-﻿# NFIC loss and SLC39A8 (ZIP8) activation in inflammation-driven knee osteoarthritis
+# NFIC loss and SLC39A8 (ZIP8) activation in inflammation-driven knee osteoarthritis
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25160792.svg)](https://doi.org/10.5281/zenodo.25160792)
 
@@ -13,14 +13,12 @@ Raw public data are not redistributed here; every input is identified by its acc
 
 ## What is in the repository, and what is not
 
-- `scripts/` — the analysis pipeline as actually run (stages 1 to 21, figure and table builders,  
-  docking and MD drivers, data-download helpers).
-- `results_summary/` — compact CSV/JSON summaries that back the numbers reported in the manuscript  
-  (no expression matrices, no trajectories).
+- `scripts/` — the analysis pipeline as actually run (stages 1 to 43, including LDSC munging and rg scripts; `scripts/final_figures/` holds the final publication figure scripts; docking and MD drivers, data-download helpers).
+- `results_summary/` — compact CSV/JSON summaries that back the numbers reported in the manuscript (including `ldsc/` munged HapMap3 sumstats and `added_evidence/LDSC_RESULT_2026-12-15.md`; no expression matrices, no trajectories).
 - `env/` — the exact Python environment (`environment.txt`, `requirements.txt`).
 - `data_dictionaries/` — column-level description of the summary tables.
 
-**Not included:** raw GEO matrices, single-cell count matrices, genotype/eQTL summary statistics,  
+**Not included:** raw GEO matrices, single-cell count matrices, full genotype/eQTL summary statistics,  
 docking pose files, MD trajectories and system topologies. Sources and accessions are listed below.  
 MD trajectories are ~1.5 GB per system and are available from the authors on request.
 
